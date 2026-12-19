@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "brix": {
+      "type": "http",
+      "url": "https://brix-mcp-68098046050.asia-northeast3.run.app/mcp",
+      "oauth": {
+        "clientId": "f337f2d6-b795-47c0-8578-30a525ef59b8",
+        "callbackUrl": "http://127.0.0.1:48196/callback/FVk3now9Uc3W",
+        "callbackPort": 48196
+      }
+    }
+  }
+}

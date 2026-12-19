@@ -1,0 +1,13 @@
+{
+  "name": "brix",
+  "version": "0.1.0",
+  "description": "Codex에서 BRIX 팀 문서와 업무를 조회하고 업데이트합니다.",
+  "author": { "name": "two-paak" },
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "BRIX",
+    "shortDescription": "저장소 맥락과 팀 백로그를 Codex에서 확인하세요.",
+    "category": "Productivity",
+    "defaultPrompt": ["현재 저장소의 BRIX 팀과 개발 규율을 읽어 줘.", "BRIX에서 내가 착수할 수 있는 작업을 찾아 줘."]
+  }
+}
